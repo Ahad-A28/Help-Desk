@@ -1,0 +1,6 @@
+# Add All ignore files
+
+node_modules/
+dist/
+.env
+ 
